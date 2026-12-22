@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare for Job Interviews · 求职助手"
+  short_description: "中文简历诊断、岗位匹配、投递沟通、模拟面试与离线报告生成"
+  default_prompt: "请用 $prepare-for-job-interviews 对照岗位要求检查简历，给出有原文依据的修改建议。"
